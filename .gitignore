@@ -21,6 +21,7 @@ Thumbs.db
 *.apk
 *.zip
 *.elf
+releases/su
 
 # 原料目录：打包输入与固件备份不入库
 build-inputs/*
